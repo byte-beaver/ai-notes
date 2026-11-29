@@ -29,3 +29,25 @@
  - Monitor (continuous monitoring & validation)
  - Reevaluate and Redefine objectives and requirements if deviated
  - Retire
+
+##AI System functions
+- Cloud computing
+- Edge computing
+ * For faster responses to IoT devices
+- Models
+ - Training data
+ - Model under training
+  * generally trained on preset and curated data
+  * can also be trained directly at edge (for eg., smart home devices collect data and train on real-time data)
+  * Hybrid approach (both cloud and edge) >> Autonomous cars (for critical functions, edge will respond while for less important, cloud will collect data and train the model)
+ - Trained model
+ - Deploy to environment
+- Resource pools and provisioning
+ * GPUs, NPUs
+ * FGPA,DSP ASIC(Application specific IC)
+ * the resource provisioning must be on-demand and scalable
+- Prediction
+- Symbolic AI >> Rule-based AI using explicit symbols.
+- Big Data >> Large and complex datasets enabling AI and analytics.
+- Cloud Computing >> Centralized computing resources accessed over the internet.
+- Edge Computing >> Local processing close to the data source  
