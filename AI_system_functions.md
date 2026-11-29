@@ -24,4 +24,8 @@
 * Logic Programming and AI Agents
     Logic programming uses formal logic languages like Prolog to model human reasoning.
     AI agents use logic programming combined with natural language processing to reason and generalize about their environment.
-    
+- Deploy and ops
+ - Updates and Support
+ - Monitor (continuous monitoring & validation)
+ - Reevaluate and Redefine objectives and requirements if deviated
+ - Retire
