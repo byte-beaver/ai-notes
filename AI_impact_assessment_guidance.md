@@ -1,0 +1,14 @@
+- AISIA (AI System Impact assessment)
+- This module explains the relationship between AI system impact assessments (AISIA) and the ISO IEC standards 42001
+- and 23894, focusing on practical implementation for organizations
+- Relationship between AISIA and ISO IEC Standards
+- AISIA provides a structured approach to assess AI system impacts consistently across the AI lifecycle, including design, deployment, and evaluation
+**- It aligns with ISO IEC 42001**
+- by guiding organizations on when to conduct assessments based on context, stakeholder expectations, legal requirements, and risk levels.
+- Implementation and Reassessment Triggers
+  - Organizations should document and apply AISIA iteratively to manage AI risks effectively.
+  - Reassessment is necessary when there are changes in AI system purpose, increased data sensitivity, or greater model complexity, as even small updates can significantly affect impact.
+- Purpose and Outcome of AISIA
+  - AISIA ensures AI systems are developed and operated safely and ethically.
+  - It supports organizations in maintaining responsible AI use by continuously evaluating potential risks and impacts throughout the system lifecycle.
+  - 
