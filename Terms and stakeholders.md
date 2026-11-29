@@ -42,12 +42,12 @@
   - Explainability
 - stakeholders
 - Lifecycle (Transparency, explainability, security and privacy, risk management (ISO 23894), Governance
-  - Inception
-  - Design and Dev
-  - V&V
-  - Deploy
-  - Ops
-  - Reevaluation
-  - Retire
+    Inception
+    Design and Dev
+    V&V
+    Deploy >> Final configurations too
+    Ops
+    Reevaluation
+    Retire
   - 
   
